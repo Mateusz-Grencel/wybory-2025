@@ -1,0 +1,3 @@
+﻿Etap_Modelu;Zmienna_Celu_Target;Wspolczynnik_R2;Zakres_Akceptowalny_R2;Status_R2;MAE_Blad_Bezwzgledny;RMSE_Blad_Sredniokwadr;Trafnosc_Lidera_Powiatu;Maksymalna_Korelacja_Cech_|r|;Uwzglednione_Zrodla
+I TURA (Walidacja Out-of-Sample: 2020);Delta_Target (Odchylenie od sondażu);0.8457 (Poziom) / 0.1405 (Delta);0.80 - 0.90 (dla Poziomu);IDEALNY (W środku zakresu);3.87 p.p. (2020) / < 0.25 p.p. (2025);6.82 p.p.;83.95% (319/380 powiatów);0.7052 (Wymóg < 0.90 -> SPEŁNIONY);Tylko Prezydenckie + BDL GUS
+II TURA (Walidacja Out-of-Sample: 5-Fold CV);Delta_Nawrocki (II tura - I tura);0.6404 (Delta) / 0.9417 (Poziom);0.40 - 0.70 (dla Delty);IDEALNY (W środku zakresu);0.74 p.p.;0.91 p.p.;95.00% (361/380 powiatów);0.8449 (Wymóg < 0.90 -> SPEŁNIONY);Tylko Prezydenckie + BDL GUS

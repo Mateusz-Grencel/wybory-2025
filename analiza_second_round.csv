@@ -1,0 +1,7 @@
+Data,Pracownia,Typ_Badania,Nazwa_Badania,Wielkosc_Proby,Sondaz_25_Wynik_Kandydata_Trzaskowski,Sondaz_25_Wynik_Kandydata_Nawrocki,Sondaz_25_Przewaga_Lidera,Sondaz_25_Wskazany_Zwyciezca,Sondaz_25_Blad_Wzgledem_Wyniku_Koncowego_Trzaskowski,Sondaz_25_Blad_Wzgledem_Wyniku_Koncowego_Nawrocki,Sondaz_25_Sredni_Blad_Bezwzgledny_MAE,Sondaz_25_Trafnosc_Wskazania_Zwyciezcy
+2025-05-18,OGB,Exit poll (I tura - badanie II tury),OGB (1st roundexit poll) /TV Republika,"92,108",47.2,38.0,9.2,Trzaskowski,-1.91,-12.89,7.4,NIE
+2025-06-01,OGB,Exit poll,OGB (exit poll) /TV Republika,"100,567",50.17,49.83,0.34,Trzaskowski,1.06,-1.06,1.06,NIE
+2025-06-01,Ipsos,Exit poll,"Ipsos(exit poll) /TVP,TVN24,Polsat News",b.d.,50.3,49.7,0.6,Trzaskowski,1.19,-1.19,1.19,NIE
+2025-06-01,Ipsos,Late poll,"Ipsos(late poll) /TVP,TVN24,Polsat News",b.d.,49.3,50.7,1.4,Nawrocki,0.19,-0.19,0.19,TAK
+2025-06-02,Ipsos,2nd Late poll,"Ipsos(2ndlate poll) /TVP,TVN24,Polsat News",b.d.,49.0,51.0,2.0,Nawrocki,-0.11,0.11,0.11,TAK
+2025-06-01,PKW,Wynik oficjalny,2025 presidential election,"20,844,163",49.11,50.89,1.78,Nawrocki,0.0,0.0,0.0,TAK

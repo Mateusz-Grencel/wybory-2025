@@ -1,0 +1,28 @@
+﻿Cecha;Waga_Gain;Udzial_Procentowy;Kategoria
+sondaz;395;14.6294;Cechy Kandydata i Kampanii
+bdl_Powiat_spol-demog_Struktura_wieku_65plus_pct;297;11.0;Społeczno-demograficzne (BDL GUS)
+bdl_Powiat_spol-demog_Gospodarstwa_domowe_srednia_wielkosc;239;sie.19;Społeczno-demograficzne (BDL GUS)
+bdl_Powiat_Osoby_fizyczne_na_100_produkcyjny;212;lip.19;Ekonomiczne (BDL GUS)
+bdl_Powiat_spol-demog_Urbanizacja_pct;167;6.1852;Społeczno-demograficzne (BDL GUS)
+bdl_Powiat_Bezrobocie_struktura;143;maj.63;Ekonomiczne (BDL GUS)
+wiek;137;5.0741;Cechy Kandydata i Kampanii
+bdl_Powiat_spol-demog_Gestosc_zaludnienia;133;kwi.59;Społeczno-demograficzne (BDL GUS)
+bdl_Powiat_Wynagrodzenie;124;kwi.26;Ekonomiczne (BDL GUS)
+bdl_Powiat_spol-demog_Wyksztalcenie_wyzsze_pct;109;4.037;Społeczno-demograficzne (BDL GUS)
+blok_Centrum_liberalne;100;mar.37;Cechy Kandydata i Kampanii
+bdl_Powiat_Budownictwo_mieszkaniowe_per_1000;81;3.0;Cechy rynkowe i mieszkaniowe (BDL GUS)
+bdl_Powiat_Bezrobocie_stopa;79;lut.59;Ekonomiczne (BDL GUS)
+bdl_Powiat_spol-demog_Feminizacja_wspolczynnik;72;lut.67;Społeczno-demograficzne (BDL GUS)
+bdl_Powiat_spol-demog_Przyrost_naturalny_per_1000;72;lut.67;Społeczno-demograficzne (BDL GUS)
+blok_Prawica_konserwatywna;70;lut.26;Cechy Kandydata i Kampanii
+blok_Antysystem_protest;67;lut.15;Cechy Kandydata i Kampanii
+bdl_Powiat_Saldo_migracji_per_1000;41;sty.85;Cechy rynkowe i mieszkaniowe (BDL GUS)
+bdl_Powiat_Dochody_wlasne_JST_per_capita;40;sty.15;Ekonomiczne (BDL GUS)
+bdl_Powiat_Wynagrodzenie_zmiana_pct;37;sty.04;Ekonomiczne (BDL GUS)
+bdl_Powiat_Inwestycje_przedsiebiorstw_per_capita;25;0.9259;Ekonomiczne (BDL GUS)
+bdl_Powiat_spol-demog_Struktura_wieku_produkcyjny_pct;23;0.8519;Społeczno-demograficzne (BDL GUS)
+home;21;0.7778;Cechy Kandydata i Kampanii
+duza_partia;13;0.4815;Cechy Kandydata i Kampanii
+blok_Lewica;2;0.0741;Cechy Kandydata i Kampanii
+blok_Nurt_ludowy;1;0.037;Cechy Kandydata i Kampanii
+blok_Inne_niezalezny;0;0.0;Cechy Kandydata i Kampanii

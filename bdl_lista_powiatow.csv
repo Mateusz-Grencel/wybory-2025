@@ -1,0 +1,383 @@
+﻿unit_id_bdl,nazwa,teryt_4cyfrowy
+011212001000,Powiat bocheński,0112
+011212006000,Powiat krakowski,0112
+011212008000,Powiat miechowski,0112
+011212009000,Powiat myślenicki,0112
+011212014000,Powiat proszowicki,0112
+011212019000,Powiat wielicki,0112
+011212161000,Powiat m. Kraków,0112
+011212205000,Powiat gorlicki,0112
+011212207000,Powiat limanowski,0112
+011212210000,Powiat nowosądecki,0112
+011212262000,Powiat m. Nowy Sącz,0112
+011212303000,Powiat chrzanowski,0112
+011212312000,Powiat olkuski,0112
+011212313000,Powiat oświęcimski,0112
+011212318000,Powiat wadowicki,0112
+011212402000,Powiat brzeski,0112
+011212404000,Powiat dąbrowski,0112
+011212416000,Powiat tarnowski,0112
+011212463000,Powiat m. Tarnów,0112
+011216911000,Powiat nowotarski,0112
+011216915000,Powiat suski,0112
+011216917000,Powiat tatrzański,0112
+012414402000,Powiat bielski,0124
+012414403000,Powiat cieszyński,0124
+012414417000,Powiat żywiecki,0124
+012414461000,Powiat m. Bielsko-Biała,0124
+012414507000,Powiat lubliniecki,0124
+012414513000,Powiat tarnogórski,0124
+012414562000,Powiat m. Bytom,0124
+012414571000,Powiat m. Piekary Śląskie,0124
+012414604000,Powiat częstochowski,0124
+012414606000,Powiat kłobucki,0124
+012414609000,Powiat myszkowski,0124
+012414664000,Powiat m. Częstochowa,0124
+012414705000,Powiat gliwicki,0124
+012414766000,Powiat m. Gliwice,0124
+012414778000,Powiat m. Zabrze,0124
+012414863000,Powiat m. Chorzów,0124
+012414869000,Powiat m. Katowice,0124
+012414870000,Powiat m. Mysłowice,0124
+012414872000,Powiat m. Ruda Śląska,0124
+012414874000,Powiat m. Siemianowice Śląskie,0124
+012414876000,Powiat m. Świętochłowice,0124
+012414911000,Powiat raciborski,0124
+012414912000,Powiat rybnicki,0124
+012414915000,Powiat wodzisławski,0124
+012414967000,Powiat m. Jastrzębie-Zdrój,0124
+012414973000,Powiat m. Rybnik,0124
+012414979000,Powiat m. Żory,0124
+012415001000,Powiat będziński,0124
+012415016000,Powiat zawierciański,0124
+012415065000,Powiat m. Dąbrowa Górnicza,0124
+012415068000,Powiat m. Jaworzno,0124
+012415075000,Powiat m. Sosnowiec,0124
+012415108000,Powiat mikołowski,0124
+012415110000,Powiat pszczyński,0124
+012415114000,Powiat bieruńsko-lędziński,0124
+012415177000,Powiat m. Tychy,0124
+020811301000,Powiat gorzowski,0208
+020811303000,Powiat międzyrzecki,0208
+020811305000,Powiat słubicki,0208
+020811306000,Powiat strzelecko-drezdenecki,0208
+020811307000,Powiat sulęciński,0208
+020811361000,Powiat m. Gorzów Wielkopolski,0208
+020811402000,Powiat krośnieński,0208
+020811404000,Powiat nowosolski,0208
+020811408000,Powiat świebodziński,0208
+020811409000,Powiat zielonogórski,0208
+020811410000,Powiat żagański,0208
+020811411000,Powiat żarski,0208
+020811412000,Powiat wschowski,0208
+020811462000,Powiat m. Zielona Góra,0208
+023015706000,Powiat jarociński,0230
+023015707000,Powiat kaliski,0230
+023015708000,Powiat kępiński,0230
+023015712000,Powiat krotoszyński,0230
+023015717000,Powiat ostrowski,0230
+023015718000,Powiat ostrzeszowski,0230
+023015720000,Powiat pleszewski,0230
+023015761000,Powiat m. Kalisz,0230
+023015803000,Powiat gnieźnieński,0230
+023015809000,Powiat kolski,0230
+023015810000,Powiat koniński,0230
+023015823000,Powiat słupecki,0230
+023015827000,Powiat turecki,0230
+023015830000,Powiat wrzesiński,0230
+023015862000,Powiat m. Konin,0230
+023015904000,Powiat gostyński,0230
+023015905000,Powiat grodziski,0230
+023015911000,Powiat kościański,0230
+023015913000,Powiat leszczyński,0230
+023015914000,Powiat międzychodzki,0230
+023015915000,Powiat nowotomyski,0230
+023015922000,Powiat rawicki,0230
+023015929000,Powiat wolsztyński,0230
+023015963000,Powiat m. Leszno,0230
+023016001000,Powiat chodzieski,0230
+023016002000,Powiat czarnkowsko-trzcianecki,0230
+023016019000,Powiat pilski,0230
+023016028000,Powiat wągrowiecki,0230
+023016031000,Powiat złotowski,0230
+023016116000,Powiat obornicki,0230
+023016121000,Powiat poznański,0230
+023016124000,Powiat szamotulski,0230
+023016125000,Powiat średzki,0230
+023016126000,Powiat śremski,0230
+023016264000,Powiat m. Poznań,0230
+023216301000,Powiat białogardzki,0232
+023216308000,Powiat kołobrzeski,0232
+023216309000,Powiat koszaliński,0232
+023216313000,Powiat sławieński,0232
+023216361000,Powiat m. Koszalin,0232
+023216402000,Powiat choszczeński,0232
+023216403000,Powiat drawski,0232
+023216410000,Powiat myśliborski,0232
+023216412000,Powiat pyrzycki,0232
+023216415000,Powiat szczecinecki,0232
+023216416000,Powiat świdwiński,0232
+023216417000,Powiat wałecki,0232
+023216418000,Powiat łobeski,0232
+023216562000,Powiat m. Szczecin,0232
+023216604000,Powiat goleniowski,0232
+023216605000,Powiat gryficki,0232
+023216606000,Powiat gryfiński,0232
+023216607000,Powiat kamieński,0232
+023216611000,Powiat policki,0232
+023216614000,Powiat stargardzki,0232
+023216663000,Powiat m. Świnoujście,0232
+030210101000,Powiat bolesławiecki,0302
+030210105000,Powiat jaworski,0302
+030210106000,Powiat karkonoski,0302
+030210107000,Powiat kamiennogórski,0302
+030210110000,Powiat lubański,0302
+030210112000,Powiat lwówecki,0302
+030210125000,Powiat zgorzelecki,0302
+030210126000,Powiat złotoryjski,0302
+030210161000,Powiat m. Jelenia Góra,0302
+030210203000,Powiat głogowski,0302
+030210204000,Powiat górowski,0302
+030210209000,Powiat legnicki,0302
+030210211000,Powiat lubiński,0302
+030210216000,Powiat polkowicki,0302
+030210262000,Powiat m. Legnica,0302
+030210302000,Powiat dzierżoniowski,0302
+030210308000,Powiat kłodzki,0302
+030210319000,Powiat świdnicki,0302
+030210321000,Powiat wałbrzyski,0302
+030210324000,Powiat ząbkowicki,0302
+030210363000,Powiat m. Wałbrzych do 2002,0302
+030210365000,Powiat m. Wałbrzych od 2013,0302
+030210413000,Powiat milicki,0302
+030210414000,Powiat oleśnicki,0302
+030210415000,Powiat oławski,0302
+030210417000,Powiat strzeliński,0302
+030210418000,Powiat średzki,0302
+030210420000,Powiat trzebnicki,0302
+030210422000,Powiat wołowski,0302
+030210423000,Powiat wrocławski,0302
+030210564000,Powiat m. Wrocław,0302
+031613101000,Powiat brzeski,0316
+031613102000,Powiat głubczycki,0316
+031613106000,Powiat namysłowski,0316
+031613107000,Powiat nyski,0316
+031613110000,Powiat prudnicki,0316
+031613203000,Powiat kędzierzyńsko-kozielski,0316
+031613204000,Powiat kluczborski,0316
+031613205000,Powiat krapkowicki,0316
+031613208000,Powiat oleski,0316
+031613209000,Powiat opolski,0316
+031613211000,Powiat strzelecki,0316
+031613261000,Powiat m. Opole,0316
+040410603000,Powiat bydgoski,0404
+040410615000,Powiat toruński,0404
+040410661000,Powiat m. Bydgoszcz,0404
+040410663000,Powiat m. Toruń,0404
+040410702000,Powiat brodnicki,0404
+040410704000,Powiat chełmiński,0404
+040410705000,Powiat golubsko-dobrzyński,0404
+040410706000,Powiat grudziądzki,0404
+040410712000,Powiat rypiński,0404
+040410717000,Powiat wąbrzeski,0404
+040410762000,Powiat m. Grudziądz,0404
+040410801000,Powiat aleksandrowski,0404
+040410808000,Powiat lipnowski,0404
+040410811000,Powiat radziejowski,0404
+040410818000,Powiat włocławski,0404
+040410864000,Powiat m. Włocławek,0404
+040416707000,Powiat inowrocławski,0404
+040416709000,Powiat mogileński,0404
+040416710000,Powiat nakielski,0404
+040416719000,Powiat żniński,0404
+040416813000,Powiat sępoleński,0404
+040416814000,Powiat świecki,0404
+040416816000,Powiat tucholski,0404
+042214004000,Powiat gdański,0422
+042214005000,Powiat kartuski,0422
+042214010000,Powiat nowodworski,0422
+042214011000,Powiat pucki,0422
+042214015000,Powiat wejherowski,0422
+042214101000,Powiat bytowski,0422
+042214108000,Powiat lęborski,0422
+042214112000,Powiat słupski,0422
+042214163000,Powiat m. Słupsk,0422
+042214207000,Powiat kwidzyński,0422
+042214209000,Powiat malborski,0422
+042214213000,Powiat starogardzki,0422
+042214214000,Powiat tczewski,0422
+042214216000,Powiat sztumski,0422
+042214361000,Powiat m. Gdańsk,0422
+042214362000,Powiat m. Gdynia,0422
+042214364000,Powiat m. Sopot,0422
+042217202000,Powiat chojnicki,0422
+042217203000,Powiat człuchowski,0422
+042217206000,Powiat kościerski,0422
+042815402000,Powiat braniewski,0428
+042815403000,Powiat działdowski,0428
+042815404000,Powiat elbląski,0428
+042815407000,Powiat iławski,0428
+042815412000,Powiat nowomiejski,0428
+042815415000,Powiat ostródzki,0428
+042815461000,Powiat m. Elbląg,0428
+042815505000,Powiat ełcki,0428
+042815506000,Powiat giżycki,0428
+042815513000,Powiat olecki,0428
+042815516000,Powiat piski,0428
+042815518000,Powiat gołdapski,0428
+042815519000,Powiat węgorzewski,0428
+042815601000,Powiat bartoszycki,0428
+042815608000,Powiat kętrzyński,0428
+042815609000,Powiat lidzbarski,0428
+042815610000,Powiat mrągowski,0428
+042815611000,Powiat nidzicki,0428
+042815614000,Powiat olsztyński,0428
+042815617000,Powiat szczycieński,0428
+042815662000,Powiat m. Olsztyn,0428
+051011506000,Powiat łódzki wschodni,0510
+051011508000,Powiat pabianicki,0510
+051011520000,Powiat zgierski,0510
+051011521000,Powiat brzeziński,0510
+051011661000,Powiat m. Łódź,0510
+051011701000,Powiat bełchatowski,0510
+051011707000,Powiat opoczyński,0510
+051011710000,Powiat piotrkowski,0510
+051011712000,Powiat radomszczański,0510
+051011716000,Powiat tomaszowski,0510
+051011762000,Powiat m. Piotrków Trybunalski,0510
+051011803000,Powiat łaski,0510
+051011809000,Powiat pajęczański,0510
+051011811000,Powiat poddębicki,0510
+051011814000,Powiat sieradzki,0510
+051011817000,Powiat wieluński,0510
+051011818000,Powiat wieruszowski,0510
+051011819000,Powiat zduńskowolski,0510
+051011902000,Powiat kutnowski,0510
+051011904000,Powiat łęczycki,0510
+051011905000,Powiat łowicki,0510
+051011913000,Powiat rawski,0510
+051011915000,Powiat skierniewicki,0510
+051011963000,Powiat m. Skierniewice,0510
+052615204000,Powiat kielecki,0526
+052615205000,Powiat konecki,0526
+052615207000,Powiat ostrowiecki,0526
+052615210000,Powiat skarżyski,0526
+052615211000,Powiat starachowicki,0526
+052615261000,Powiat m. Kielce,0526
+052615301000,Powiat buski,0526
+052615302000,Powiat jędrzejowski,0526
+052615303000,Powiat kazimierski,0526
+052615306000,Powiat opatowski,0526
+052615308000,Powiat pińczowski,0526
+052615309000,Powiat sandomierski,0526
+052615312000,Powiat staszowski,0526
+052615313000,Powiat włoszczowski,0526
+060610901000,Powiat bialski,0606
+060610913000,Powiat parczewski,0606
+060610915000,Powiat radzyński,0606
+060610919000,Powiat włodawski,0606
+060610961000,Powiat m. Biała Podlaska,0606
+060611002000,Powiat biłgorajski,0606
+060611003000,Powiat chełmski,0606
+060611004000,Powiat hrubieszowski,0606
+060611006000,Powiat krasnostawski,0606
+060611018000,Powiat tomaszowski,0606
+060611020000,Powiat zamojski,0606
+060611062000,Powiat m. Chełm,0606
+060611064000,Powiat m. Zamość,0606
+060611108000,Powiat lubartowski,0606
+060611109000,Powiat lubelski,0606
+060611110000,Powiat łęczyński,0606
+060611117000,Powiat świdnicki,0606
+060611163000,Powiat m. Lublin,0606
+060611205000,Powiat janowski,0606
+060611207000,Powiat kraśnicki,0606
+060611211000,Powiat łukowski,0606
+060611212000,Powiat opolski,0606
+060611214000,Powiat puławski,0606
+060611216000,Powiat rycki,0606
+061813301000,Powiat bieszczadzki,0618
+061813302000,Powiat brzozowski,0618
+061813305000,Powiat jasielski,0618
+061813307000,Powiat krośnieński,0618
+061813317000,Powiat sanocki,0618
+061813321000,Powiat leski,0618
+061813361000,Powiat m. Krosno,0618
+061813404000,Powiat jarosławski,0618
+061813409000,Powiat lubaczowski,0618
+061813413000,Powiat przemyski,0618
+061813414000,Powiat przeworski,0618
+061813462000,Powiat m. Przemyśl,0618
+061813506000,Powiat kolbuszowski,0618
+061813510000,Powiat łańcucki,0618
+061813515000,Powiat ropczycko-sędziszowski,0618
+061813516000,Powiat rzeszowski,0618
+061813519000,Powiat strzyżowski,0618
+061813563000,Powiat m. Rzeszów,0618
+061813603000,Powiat dębicki,0618
+061813608000,Powiat leżajski,0618
+061813611000,Powiat mielecki,0618
+061813612000,Powiat niżański,0618
+061813618000,Powiat stalowowolski,0618
+061813620000,Powiat tarnobrzeski,0618
+061813664000,Powiat m. Tarnobrzeg,0618
+062013702000,Powiat białostocki,0620
+062013711000,Powiat sokólski,0620
+062013761000,Powiat m. Białystok,0620
+062013803000,Powiat bielski,0620
+062013805000,Powiat hajnowski,0620
+062013806000,Powiat kolneński,0620
+062013807000,Powiat łomżyński,0620
+062013810000,Powiat siemiatycki,0620
+062013813000,Powiat wysokomazowiecki,0620
+062013814000,Powiat zambrowski,0620
+062013862000,Powiat m. Łomża,0620
+062013901000,Powiat augustowski,0620
+062013904000,Powiat grajewski,0620
+062013908000,Powiat moniecki,0620
+062013909000,Powiat sejneński,0620
+062013912000,Powiat suwalski,0620
+062013963000,Powiat m. Suwałki,0620
+071412831000,Powiat warszawski,0714
+071412865000,Powiat m. st. Warszawa,0714
+071412908000,Powiat legionowski,0714
+071412912000,Powiat miński,0714
+071412917000,Powiat otwocki,0714
+071412934000,Powiat wołomiński,0714
+071413005000,Powiat grodziski,0714
+071413014000,Powiat nowodworski,0714
+071413018000,Powiat piaseczyński,0714
+071413021000,Powiat pruszkowski,0714
+071413032000,Powiat warszawski zachodni,0714
+071422502000,Powiat ciechanowski,0714
+071422513000,Powiat mławski,0714
+071422520000,Powiat płoński,0714
+071422524000,Powiat pułtuski,0714
+071422537000,Powiat żuromiński,0714
+071422611000,Powiat makowski,0714
+071422615000,Powiat ostrołęcki,0714
+071422616000,Powiat ostrowski,0714
+071422622000,Powiat przasnyski,0714
+071422635000,Powiat wyszkowski,0714
+071422661000,Powiat m. Ostrołęka,0714
+071422701000,Powiat białobrzeski,0714
+071422707000,Powiat kozienicki,0714
+071422709000,Powiat lipski,0714
+071422723000,Powiat przysuski,0714
+071422725000,Powiat radomski,0714
+071422730000,Powiat szydłowiecki,0714
+071422736000,Powiat zwoleński,0714
+071422763000,Powiat m. Radom,0714
+071427004000,Powiat gostyniński,0714
+071427019000,Powiat płocki,0714
+071427027000,Powiat sierpecki,0714
+071427062000,Powiat m. Płock,0714
+071427103000,Powiat garwoliński,0714
+071427110000,Powiat łosicki,0714
+071427126000,Powiat siedlecki,0714
+071427129000,Powiat sokołowski,0714
+071427133000,Powiat węgrowski,0714
+071427164000,Powiat m. Siedlce,0714
+071427306000,Powiat grójecki,0714
+071427328000,Powiat sochaczewski,0714
+071427338000,Powiat żyrardowski,0714

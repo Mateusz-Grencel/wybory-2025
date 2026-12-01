@@ -1,0 +1,89 @@
+﻿Imie;Nazwisko;Rok_wyborow;Partia_popierajaca;Prezydent_Plec;Prezydent_Grupa_Wiekowa;Prezydent_Wiek;Prezydent_Lata_W_Polityce;Prezydent_Wyksztalcenie_Wyzsze;Prezydent_Zawod_Prestizowy;Prezydent_Ranga_Urzedu;Prezydent_Doswiadczenie_Urzednicze;Prezydent_Kandydat_Niska_Ranga_Urzedu;Prezydent_Status_Urzedujacy;Prezydent_Czy_Rekandydat;Prezydent_Czy_Duza_Partia;Prezydent_Czy_Startowal_Wczesniej;Prezydent_Poprzedni_Wynik_I_Tura;Prezydent_Liczba_Poprzednich_Startow;Blok_Polityczny;Partia_Poparcie_Ostatni_Sejm;Partia_Poparcie_Ostatni_PE;Partia_Poparcie_Ostatni_Samorzad;Partia_Poparcie_Ostatnie_Referendum;Blok_Prawica_konserwatywna;Blok_Centrum_liberalne;Blok_Lewica;Blok_Nurt_ludowy;Blok_Antysystem_protest;Blok_Inne_niezalezny;Target_Wynik_I_Tury;Target_Wynik_II_Tury;Target_Czy_Wygral;Target_Czy_II_Tura
+Roman;Bartoszcze;1990;PSL;1;1;44;1;0;0;3;1;0;0;0;1;0;0.0;0;Nurt_ludowy;15.0;0.0;10.0;0.0;0;0;0;1;0;0;7.15;0.0;0;0
+Włodzimierz;Cimoszewicz;1990;SdRP;1;1;40;1;1;1;3;1;0;0;0;1;0;0.0;0;Lewica;25.0;0.0;5.0;0.0;0;0;1;0;0;0;9.21;0.0;0;0
+Tadeusz;Mazowiecki;1990;KO Solidarność;1;3;63;1;1;0;6;1;0;0;0;1;0;0.0;0;Centrum_liberalne;35.0;0.0;53.0;0.0;0;1;0;0;0;0;18.08;0.0;0;0
+Leszek;Moczulski;1990;KPN;1;2;60;11;1;0;1;0;1;0;0;0;0;0.0;0;Prawica_konserwatywna;0.0;0.0;0.0;0.0;1;0;0;0;0;0;2.5;0.0;0;0
+Stanisław;Tymiński;1990;bezpartyjny;1;1;42;0;0;0;1;0;1;0;0;0;0;0.0;0;Antysystem_protest;0.0;0.0;0.0;0.0;0;0;0;0;1;0;23.1;25.75;0;1
+Lech;Wałęsa;1990;NSZZ Solidarność;1;2;47;10;0;0;1;0;1;0;0;1;0;0.0;0;Prawica_konserwatywna;35.0;0.0;53.0;0.0;1;0;0;0;0;0;39.96;74.25;1;1
+Leszek;Bubel;1995;Polska Partia Narodowa (wcześniej PWN);1;1;38;4;0;0;3;1;0;0;0;0;0;0.0;0;Antysystem_protest;0.11;0.0;0.0;0.0;0;0;0;0;1;0;0.04;0.0;0;0
+Hanna;Gronkiewicz-Waltz;1995;ZChN;0;1;43;3;1;1;5;1;0;0;0;1;0;0.0;0;Prawica_konserwatywna;6.37;0.0;5.0;0.0;1;0;0;0;0;0;2.76;0.0;0;0
+Janusz;Korwin-Mikke;1995;UPR;1;2;53;33;1;0;3;1;0;0;0;0;0;0.0;0;Antysystem_protest;3.18;0.0;1.0;0.0;0;0;0;0;1;0;2.43;0.0;0;0
+Tadeusz;Koźluk;1995;bezpartyjny;1;3;65;0;1;1;1;0;1;0;0;0;0;0.0;0;Inne_niezalezny;0.0;0.0;0.0;0.0;0;0;0;0;0;1;0.15;0.0;0;0
+Jacek;Kuroń;1995;Unia Wolności;1;3;61;19;1;0;5;1;0;0;0;1;0;0.0;0;Centrum_liberalne;10.59;0.0;18.0;0.0;0;1;0;0;0;0;9.22;0.0;0;0
+Aleksander;Kwaśniewski;1995;SdRP;1;1;41;10;0;0;5;1;0;0;0;1;0;0.0;0;Lewica;20.41;0.0;20.0;0.0;0;0;1;0;0;0;35.11;51.72;1;1
+Andrzej;Lepper;1995;Samoobrona;1;1;41;4;0;0;1;0;1;0;0;0;0;0.0;0;Antysystem_protest;2.78;0.0;1.0;0.0;0;0;0;0;1;0;1.32;0.0;0;0
+Jan;Olszewski;1995;ROP;1;3;65;19;1;1;6;1;0;0;0;1;0;0.0;0;Prawica_konserwatywna;4.42;0.0;5.0;0.0;1;0;0;0;0;0;6.86;0.0;0;0
+Waldemar;Pawlak;1995;PSL;1;1;36;6;1;0;6;1;0;0;0;1;0;0.0;0;Nurt_ludowy;15.4;0.0;25.0;0.0;0;0;0;1;0;0;4.31;0.0;0;0
+Jan;Pietrzak;1995;bezpartyjny;1;2;58;0;1;0;1;0;1;0;0;0;0;0.0;0;Prawica_konserwatywna;0.0;0.0;0.0;0.0;1;0;0;0;0;0;1.12;0.0;0;0
+Kazimierz;Piotrowicz;1995;bezpartyjny;1;2;51;0;0;0;1;0;1;0;0;0;0;0.0;0;Inne_niezalezny;0.0;0.0;0.0;0.0;0;0;0;0;0;1;0.07;0.0;0;0
+Lech;Wałęsa;1995;NSZZ Solidarn.;1;2;52;15;0;0;6;1;0;1;1;1;1;39.96;1;Prawica_konserwatywna;5.41;0.0;15.0;0.0;1;0;0;0;0;0;33.11;48.28;0;1
+Tadeusz;Zieliński;1995;Unia Pracy;1;3;69;6;1;1;5;1;0;0;0;1;0;0.0;0;Lewica;7.28;0.0;3.0;0.0;0;0;1;0;0;0;3.53;0.0;0;0
+Dariusz;Grabowski;2000;Koalicja dla Polski;1;2;50;11;1;1;3;1;0;0;0;0;0;0.0;0;Prawica_konserwatywna;5.56;0.0;2.0;42.86;1;0;0;0;0;0;0.4;0.0;0;0
+Piotr;Ikonowicz;2000;PPS;1;1;44;19;1;0;3;1;0;0;0;0;0;0.0;0;Lewica;0.0;0.0;0.0;42.86;0;0;1;0;0;0;0.22;0.0;0;0
+Jarosław;Kalinowski;2000;PSL;1;1;38;11;1;0;5;1;0;0;0;1;0;0.0;0;Nurt_ludowy;7.31;0.0;12.0;42.86;0;0;0;1;0;0;5.95;0.0;0;0
+Janusz;Korwin-Mikke;2000;UPR;1;2;58;38;1;0;3;1;0;0;1;0;1;2.43;1;Antysystem_protest;2.03;0.0;1.0;42.86;0;0;0;0;1;0;1.43;0.0;0;0
+Marian;Krzaklewski;2000;AWS;1;2;50;11;1;1;3;1;0;0;0;1;0;0.0;0;Prawica_konserwatywna;33.83;0.0;34.0;42.86;1;0;0;0;0;0;15.57;0.0;0;0
+Aleksander;Kwaśniewski;2000;SLD / UP;1;2;46;15;0;0;6;1;0;1;1;1;1;35.11;1;Lewica;27.13;0.0;31.0;42.86;0;0;1;0;0;0;53.9;0.0;1;0
+Andrzej;Lepper;2000;Samoobrona;1;2;46;9;0;0;1;0;1;0;1;0;1;1.32;1;Antysystem_protest;0.08;0.0;2.0;42.86;0;0;0;0;1;0;3.05;0.0;0;0
+Andrzej;Olechowski;2000;bezpartyjny;1;2;53;9;1;1;5;1;0;0;0;0;0;0.0;0;Inne_niezalezny;0.0;0.0;0.0;0.0;0;0;0;0;0;1;17.3;0.0;0;0
+Bogdan;Pawłowski;2000;bezpartyjny;1;2;55;0;1;1;1;0;1;0;0;0;0;0.0;0;Inne_niezalezny;0.0;0.0;0.0;0.0;0;0;0;0;0;1;0.1;0.0;0;0
+Lech;Wałęsa;2000;ChDRP;1;2;57;20;0;0;6;1;0;0;1;0;1;33.11;2;Prawica_konserwatywna;0.0;0.0;0.0;42.86;1;0;0;0;0;0;1.01;0.0;0;0
+Tadeusz;Wilecki;2000;Stronnictwo Narodowe;1;2;55;8;0;0;1;0;1;0;0;0;0;0.0;0;Prawica_konserwatywna;0.0;0.0;0.0;42.86;1;0;0;0;0;0;0.16;0.0;0;0
+Jan;Łopuszański;2000;Porozumienie Polskie;1;2;45;11;1;1;3;1;0;0;0;0;0;0.0;0;Prawica_konserwatywna;5.56;0.0;2.0;42.86;1;0;0;0;0;0;0.79;0.0;0;0
+Henryka;Bochniarz;2005;PD;0;2;58;14;1;1;5;1;0;0;0;0;0;0.0;0;Centrum_liberalne;3.1;7.33;2.0;58.85;0;1;0;0;0;0;1.26;0.0;0;0
+Marek;Borowski;2005;SdPl;1;2;59;38;1;1;5;1;0;0;0;1;0;0.0;0;Lewica;41.04;5.33;24.0;58.85;0;0;1;0;0;0;10.33;0.0;0;0
+Leszek;Bubel;2005;PPN;1;2;48;14;0;0;3;1;0;0;1;0;1;0.04;1;Antysystem_protest;0.0;0.0;0.0;58.85;0;0;0;0;1;0;0.13;0.0;0;0
+Liwiusz;Ilasz;2005;bezpartyjny;1;1;44;0;1;1;1;0;1;0;0;0;0;0.0;0;Inne_niezalezny;0.0;0.0;0.0;0.0;0;0;0;0;0;1;0.21;0.0;0;0
+Lech;Kaczyński;2005;PiS;1;2;56;16;1;1;6;1;0;0;0;1;0;0.0;0;Prawica_konserwatywna;9.5;12.67;16.0;58.85;1;0;0;0;0;0;33.1;54.04;1;1
+Jarosław;Kalinowski;2005;PSL;1;1;43;16;1;0;5;1;0;0;1;1;1;5.95;1;Nurt_ludowy;8.98;6.34;10.0;58.85;0;0;0;1;0;0;1.8;0.0;0;0
+Janusz;Korwin-Mikke;2005;UPR;1;3;63;43;1;0;3;1;0;0;1;0;1;1.43;2;Antysystem_protest;0.0;1.87;1.0;58.85;0;0;0;0;1;0;1.43;0.0;0;0
+Andrzej;Lepper;2005;Samoobrona;1;2;51;14;0;0;3;1;0;0;1;1;1;3.05;2;Antysystem_protest;10.2;10.78;15.0;58.85;0;0;0;0;1;0;15.11;0.0;0;0
+Jan;Pyszko;2005;ONP-LP;1;3;75;0;1;1;1;0;1;0;0;0;0;0.0;0;Prawica_konserwatywna;0.0;0.0;0.0;58.85;1;0;0;0;0;0;0.05;0.0;0;0
+Adam;Słomka;2005;KPN-OP;1;1;41;16;0;0;3;1;0;0;0;0;0;0.0;0;Prawica_konserwatywna;0.0;0.0;0.0;58.85;1;0;0;0;0;0;0.06;0.0;0;0
+Donald;Tusk;2005;PO;1;2;48;16;1;0;5;1;0;0;0;1;0;0.0;0;Centrum_liberalne;12.68;24.1;16.0;58.85;0;1;0;0;0;0;36.33;45.96;0;1
+Stanisław;Tymiński;2005;bezpartyjny;1;2;57;15;0;0;1;0;1;0;1;0;1;23.1;1;Inne_niezalezny;0.0;0.0;0.0;0.0;0;0;0;0;0;1;0.16;0.0;0;0
+Marek;Jurek;2010;Prawica RP;1;2;50;21;1;0;5;1;0;0;0;0;0;0.0;0;Prawica_konserwatywna;0.0;1.95;0.0;0.0;1;0;0;0;0;0;1.06;0.0;0;0
+Jarosław;Kaczyński;2010;PiS;1;3;61;21;1;1;6;1;0;0;0;1;0;0.0;0;Prawica_konserwatywna;32.11;27.4;25.08;0.0;1;0;0;0;0;0;36.46;46.99;0;1
+Bronisław;Komorowski;2010;PO;1;2;58;21;1;0;5;1;0;0;0;1;0;0.0;0;Centrum_liberalne;41.51;44.43;27.18;0.0;0;1;0;0;0;0;41.54;53.01;1;1
+Janusz;Korwin-Mikke;2010;Wolność i Praworz.;1;3;68;48;1;0;3;1;0;0;1;0;1;1.43;3;Antysystem_protest;0.0;1.1;0.0;0.0;0;0;0;0;1;0;2.48;0.0;0;0
+Andrzej;Lepper;2010;Samoobrona;1;2;56;19;0;0;5;1;0;0;1;0;1;15.11;3;Antysystem_protest;1.53;1.46;5.6;0.0;0;0;0;0;1;0;1.28;0.0;0;0
+Kornel;Morawiecki;2010;bezpartyjny;1;3;69;30;1;1;1;0;1;0;0;0;0;0.0;0;Prawica_konserwatywna;0.0;0.0;0.0;0.0;1;0;0;0;0;0;0.13;0.0;0;0
+Grzegorz;Napieralski;2010;SLD;1;1;36;20;1;0;3;1;0;0;0;1;0;0.0;0;Lewica;13.15;12.34;14.25;0.0;0;0;1;0;0;0;13.68;0.0;0;0
+Andrzej;Olechowski;2010;Stron. Demokr.;1;3;63;19;1;1;5;1;0;0;1;0;1;17.3;1;Centrum_liberalne;0.0;0.0;0.0;0.0;0;1;0;0;0;0;1.44;0.0;0;0
+Waldemar;Pawlak;2010;PSL;1;2;51;21;1;0;6;1;0;0;1;1;1;4.31;1;Nurt_ludowy;8.91;7.01;13.24;0.0;0;0;0;1;0;0;1.75;0.0;0;0
+Bogusław;Ziętek;2010;PPP;1;2;46;20;0;0;1;0;1;0;0;0;0;0.0;0;Lewica;0.99;0.7;0.0;0.0;0;0;1;0;0;0;0.18;0.0;0;0
+Grzegorz;Braun;2015;bezpartyjny;1;2;48;0;1;0;1;0;1;0;0;0;0;0.0;0;Prawica_konserwatywna;0.0;0.0;0.0;0.0;1;0;0;0;0;0;0.83;0.0;0;0
+Andrzej;Duda;2015;PiS;1;1;43;10;1;1;4;1;0;0;0;1;0;0.0;0;Prawica_konserwatywna;29.89;31.78;32.65;0.0;1;0;0;0;0;0;34.76;51.55;1;1
+Adam;Jarubas;2015;PSL;1;1;41;25;1;0;2;1;0;0;0;1;0;0.0;0;Nurt_ludowy;8.36;6.8;23.68;0.0;0;0;0;1;0;0;1.6;0.0;0;0
+Bronisław;Komorowski;2015;PO;1;3;63;26;1;0;6;1;0;1;1;1;1;41.54;1;Centrum_liberalne;39.18;32.13;26.29;0.0;0;1;0;0;0;0;33.77;48.45;0;1
+Janusz;Korwin-Mikke;2015;KORWiN;1;3;73;53;1;0;4;1;0;0;1;0;1;2.48;4;Antysystem_protest;1.06;7.15;3.89;0.0;0;0;0;0;1;0;3.26;0.0;0;0
+Marian;Kowalski;2015;Ruch Narodowy;1;2;51;22;0;0;1;0;1;0;0;0;0;0.0;0;Prawica_konserwatywna;0.0;1.4;1.57;0.0;1;0;0;0;0;0;0.52;0.0;0;0
+Paweł;Kukiz;2015;bezpartyjny (niezależny);1;2;52;0;0;0;1;0;1;0;0;0;0;0.0;0;Antysystem_protest;0.0;0.0;0.0;0.0;0;0;0;0;1;0;20.8;0.0;0;0
+Magdalena;Ogórek;2015;SLD;0;1;36;0;1;0;1;0;1;0;0;1;0;0.0;0;Lewica;8.24;9.44;8.79;0.0;0;0;1;0;0;0;2.38;0.0;0;0
+Janusz;Palikot;2015;Twój Ruch;1;2;51;10;1;0;3;1;0;0;0;1;0;0.0;0;Centrum_liberalne;10.02;3.58;1.0;0.0;0;1;0;0;0;0;1.42;0.0;0;0
+Paweł;Tanajno;2015;Demokracja Bezp.;1;1;40;13;1;0;1;0;1;0;0;0;0;0.0;0;Centrum_liberalne;0.0;0.0;0.0;0.0;0;1;0;0;0;0;0.2;0.0;0;0
+Jacek;Wilk;2015;KNP;1;1;41;4;1;1;1;0;1;0;0;0;0;0.0;0;Antysystem_protest;1.06;7.15;3.89;0.0;0;0;0;0;1;0;0.46;0.0;0;0
+Robert;Biedroń;2020;Lewica (Wiosna);1;1;44;9;1;0;4;1;0;0;0;1;0;0.0;0;Lewica;12.56;6.06;6.62;7.8;0;0;1;0;0;0;2.22;0.0;0;0
+Krzysztof;Bosak;2020;Konfederacja;1;1;38;15;0;0;3;1;0;0;0;1;0;0.0;0;Antysystem_protest;6.81;4.55;1.59;7.8;0;0;0;0;1;0;6.78;0.0;0;0
+Andrzej;Duda;2020;PiS;1;2;48;15;1;1;6;1;0;1;1;1;1;34.76;1;Prawica_konserwatywna;43.59;45.38;34.13;7.8;1;0;0;0;0;0;43.5;51.03;1;1
+Szymon;Hołownia;2020;bezpartyjny (Polska 2050);1;1;43;1;0;0;1;0;1;0;0;0;0;0.0;0;Inne_niezalezny;0.0;0.0;0.0;0.0;0;0;0;0;0;1;13.87;0.0;0;0
+Marek;Jakubiak;2020;Federacja dla RP;1;3;61;5;0;0;3;1;0;0;0;0;0;0.0;0;Prawica_konserwatywna;0.0;0.0;0.0;7.8;1;0;0;0;0;0;0.17;0.0;0;0
+Władysław;Kosiniak-Kamysz;2020;PSL (KP);1;1;38;9;1;1;5;1;0;0;0;1;0;0.0;0;Nurt_ludowy;8.55;38.47;12.07;7.8;0;0;0;1;0;0;2.36;0.0;0;0
+Mirosław;Piotrowski;2020;RPE;1;2;54;16;1;1;4;1;0;0;0;0;0;0.0;0;Prawica_konserwatywna;0.0;0.0;0.0;7.8;1;0;0;0;0;0;0.11;0.0;0;0
+Paweł;Tanajno;2020;bezpartyjny;1;1;44;18;1;0;1;0;1;0;1;0;1;0.2;1;Centrum_liberalne;0.0;0.0;0.0;0.0;0;1;0;0;0;0;0.14;0.0;0;0
+Rafał;Trzaskowski;2020;PO (KO);1;2;48;11;1;1;5;1;0;0;0;1;0;0.0;0;Centrum_liberalne;27.4;38.47;26.97;7.8;0;1;0;0;0;0;30.46;48.97;0;1
+Waldemar;Witkowski;2020;Unia Pracy;1;3;66;30;1;0;2;1;0;0;0;0;0;0.0;0;Lewica;0.0;0.0;0.0;7.8;0;0;1;0;0;0;0.14;0.0;0;0
+Stanisław;Żółtek;2020;KNP / Polexit;1;3;64;29;0;0;4;1;0;0;0;0;0;0.0;0;Antysystem_protest;0.0;0.0;0.0;7.8;0;0;0;0;1;0;0.23;0.0;0;0
+Artur;Bartoszewicz;2025;Ruch 777;1;2;51;1;1;1;1;0;1;0;0;0;0;0.0;0;Prawica_konserwatywna;0.0;0.0;0.0;40.91;1;0;0;0;0;0;0.49;0.0;0;0
+Magdalena;Biejat;2025;Lewica;0;1;43;6;1;0;5;1;0;0;0;1;0;0.0;0;Lewica;8.61;6.3;6.32;40.91;0;0;1;0;0;0;4.23;0.0;0;0
+Grzegorz;Braun;2025;Konfederacja;1;2;58;10;1;0;4;1;0;0;1;1;1;0.83;1;Antysystem_protest;7.16;12.08;7.23;40.91;0;0;0;0;1;0;6.34;0.0;0;0
+Szymon;Hołownia;2025;Polska 2050;1;2;48;6;0;0;5;1;0;0;1;1;1;13.87;1;Nurt_ludowy;14.4;6.91;14.25;40.91;0;0;0;1;0;0;4.99;0.0;0;0
+Marek;Jakubiak;2025;Federacja;1;3;66;10;0;0;3;1;0;0;1;0;1;0.17;1;Prawica_konserwatywna;0.0;0.0;0.0;40.91;1;0;0;0;0;0;0.77;0.0;0;0
+Maciej;Maciak;2025;Ruch Dobrobytu;1;2;54;19;0;0;1;0;1;0;0;0;0;0.0;0;Antysystem_protest;0.0;0.0;0.0;40.91;0;0;0;0;1;0;0.19;0.0;0;0
+Sławomir;Mentzen;2025;Konfederacja;1;1;38;10;1;0;3;1;0;0;0;1;0;0.0;0;Antysystem_protest;7.16;12.08;7.23;40.91;0;0;0;0;1;0;14.81;0.0;0;0
+Karol;Nawrocki;2025;PiS;1;1;42;4;1;0;5;1;0;0;0;1;0;0.0;0;Prawica_konserwatywna;35.38;36.16;34.27;40.91;1;0;0;0;0;0;29.54;50.89;1;1
+Joanna;Senyszyn;2025;bezpartyjny;0;3;76;35;1;1;4;1;0;0;0;1;0;0.0;0;Lewica;0.0;0.0;0.0;0.0;0;0;1;0;0;0;1.09;0.0;0;0
+Krzysztof;Stanowski;2025;bezpartyjny;1;1;42;1;0;0;1;0;1;0;0;0;0;0.0;0;Inne_niezalezny;0.0;0.0;0.0;0.0;0;0;0;0;0;1;1.24;0.0;0;0
+Rafał;Trzaskowski;2025;PO (KO);1;2;53;16;1;1;5;1;0;0;1;1;1;30.46;1;Centrum_liberalne;30.7;37.06;30.59;40.91;0;1;0;0;0;0;31.36;49.11;0;1
+Marek;Woch;2025;Bezpartyjni;1;2;46;9;1;1;2;1;0;0;0;0;0;0.0;0;Inne_niezalezny;1.86;0.93;3.01;40.91;0;0;0;0;0;1;0.09;0.0;0;0
+Adrian;Zandberg;2025;Razem;1;2;45;10;1;1;3;1;0;0;0;1;0;0.0;0;Lewica;8.61;6.3;6.32;40.91;0;0;1;0;0;0;4.86;0.0;0;0
